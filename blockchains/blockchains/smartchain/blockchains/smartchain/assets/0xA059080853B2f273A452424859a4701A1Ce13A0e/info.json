@@ -1,1 +1,21 @@
-
+{
+  "name": "Midas Tech",
+  "symbol": "MIDAS",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "Midas Tech (MIDAS) is a digital asset created on BNB Smart Chain with fixed vision price of ₹1 per Midas, aiming to build a transparent and trusted ecosystem.",
+  "website": "https://midascoinvalue.netlify.app",
+  "explorer": "https://bscscan.com/token/0xA059080853B2f273A452424859a4701A1Ce13A0e",
+  "status": "active",
+  "id": "0xA059080853B2f273A452424859a4701A1Ce13A0e",
+  "links": [
+    {
+      "name": "twitter",
+      "url": "https://twitter.com/"
+    },
+    {
+      "name": "telegram",
+      "url": "https://t.me/"
+    }
+  ]
+}
