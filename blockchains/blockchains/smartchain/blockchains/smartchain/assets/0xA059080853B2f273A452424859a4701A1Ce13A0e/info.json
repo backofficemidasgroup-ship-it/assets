@@ -1,21 +1,22 @@
 {
-  "name": "Midas Tech",
-  "symbol": "MIDAS",
+  "name": "TrustWalletToken",
+  "symbol": "TWT",
   "type": "BEP20",
   "decimals": 18,
-  "description": "Midas Tech (MIDAS) is a digital asset created on BNB Smart Chain with fixed vision price of ₹1 per Midas, aiming to build a transparent and trusted ecosystem.",
-  "website": "https://midascoinvalue.netlify.app",
-  "explorer": "https://bscscan.com/token/0xA059080853B2f273A452424859a4701A1Ce13A0e",
+  "description": "TrustWalletToken (TWT) is a BEP20 token on Binance Smart Chain.",
+  "website": "https://trustwallet.com/",
+  "explorer": "https://bscscan.com/token/0x4B0F1812e5Df2A09796481Ff14017e6005508003",
   "status": "active",
-  "id": "0xA059080853B2f273A452424859a4701A1Ce13A0e",
+  "id": "0x4B0F1812e5Df2A09796481Ff14017e6005508003",
+  "supply": "999830852.344898",
   "links": [
     {
       "name": "twitter",
-      "url": "https://twitter.com/"
+      "url": "https://twitter.com/trustwalletapp"
     },
     {
       "name": "telegram",
-      "url": "https://t.me/"
+      "url": "https://t.me/trustwallet"
     }
   ]
 }
